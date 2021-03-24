@@ -38,7 +38,7 @@ versión 1 obtendremos la siguiente URL:
 - El **cn **del usuario registrado en el sistema debe ser enviado como parámetro.
   <u>{baseUrl}/v1/token?<mark>cn=prueba</mark></u>
   
-  <img src="file:///C:/Users/dmartos/Downloads/assets/2021-03-24-13-25-45-image.png" title="" alt="" data-align="center">
+  <img src="https://i.loli.net/2021/03/24/jAPwrbJnsd6e7zH.png" title="" alt="2021-03-24-13-25-45-image.png" data-align="center">
 
 - Si la autentificación es válida, obtendrás un token valido que expirará en cierto tiempo. Cuando el token expire, se obtendrá un error **HTTP 400 – Bad Request** con la respuesta como en el siguiente ejemplo. Se deberá pedir un nuevo token para seguir realizando peticiones a la API.
   
@@ -52,14 +52,11 @@ versión 1 obtendremos la siguiente URL:
 
 - Para realizar peticiones a los métodos de la API, debes adjuntar en las cabeceras de tu petición una cabecera **Authorization **y su valor será Bearer (el tipo de token obtenido) más el valor del token que has obtenido separado por un espacio. Por ejemplo:
   
-  ``` 
-  Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJDTW9iaWxpdHkzLjAiLCJzd
-  WIiOiJwcnVlYmEiLCJhdXRob3JpdGllcyI6WyJST0xFX1VTRVIiXSwiaWF0IjoxNj
-  E2NDIxMDYyLCJleHAiOjE2MTY0MjQ2NjJ9.N8KimN9_IgtjXX2Wv-rXLKK929mavlk
-  aakxY_NzHVFgN9DWT8bqRVeTaBgL5GbzDfZSPZXDutoVwjdbTEx3FbA
+  ```
+  Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJDTW9iaWxpdHkzLjAiLCJzdWIiOiJwcnVlYmEiLCJhdXRob3JpdGllcyI6WyJST0xFX1VTRVIiXSwiaWF0IoxNjE2NDIxMDYyLCJleHAiOjE2MTY0MjQ2NjJ9.N8KimN9_IgtjXX2Wv-rXLKK929mavlkaakxY_NzHVFgN9DWT8bqRVeTaBgL5GbzDfZSPZXDutoVwjdbTEx3FbA
   ```
   
-  ![](C:\Users\dmartos\Downloads\assets\2021-03-24-13-21-32-image.png)
+  <img title="" src="https://i.loli.net/2021/03/24/N759fRtgE2PWn8h.png" alt="2021-03-24-13-21-32-image.png" data-align="center">
 
 ## Errores
 
