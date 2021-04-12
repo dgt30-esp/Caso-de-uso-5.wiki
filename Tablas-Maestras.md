@@ -1,5 +1,3 @@
-## Tablas Maestras
-
 Estos endpoints devuelven la información sobre los tipos de datos que pueden conformar el evento.
 
 #### Tipos de Baliza
