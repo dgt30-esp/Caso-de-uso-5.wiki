@@ -1,0 +1,15 @@
+El **caso de uso 5** está diseñado para recibir la información relativa a vehículos especiales (eventos dinámicos). 
+
+En el siguiente enlace se pueden encontrar todos los detalles relativos a la API REST:
+
+> [General · (cmobility30.es)](https://gitlab.cmobility30.es/dgt3.0_esp/general)
+
+Los detalles de las tablas maestras y datos que pueden componer el evento:
+
+> [Tablas Maestras](Tablas-Maestras)
+
+La estructura del evento se puede ver aquí:
+
+> [Evento](Evento)
+
+
