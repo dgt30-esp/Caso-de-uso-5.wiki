@@ -2,7 +2,7 @@ El **caso de uso 5** está diseñado para recibir la información relativa a veh
 
 En el siguiente enlace se pueden encontrar todos los detalles relativos a la API REST:
 
-> [General · (cmobility30.es)](https://gitlab.cmobility30.es/dgt3.0_esp/general)
+> [General · (cmobility30.es)](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
 
 Los detalles de las tablas maestras y datos que pueden componer el evento:
 
