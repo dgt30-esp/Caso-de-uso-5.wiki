@@ -4,7 +4,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
 - URL: {baseUrl}/v1/**events**
 
-- Body (* requeridos):
+- Body:
   
   ```
   {
@@ -23,19 +23,19 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   }
   ```
   
-  - companyId * (texto)
+  - companyId * (texto): CN del certificado
   
-  - actionId * (texto)
+  - actionId * (texto): Identificador único del evento
   
-  - dgtId (texto)
+  - dgtId (texto):
   
-  - dgtSecurityId (texto)
+  - dgtSecurityId (texto):
   
-  - beaconId * (texto): identificador de la baliza
+  - beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
   
   - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes
   
-  - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado
+  - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC
   
   - lon * (número decimal): longitud de coordenadas donde se ha generado el evento
   
@@ -45,4 +45,6 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - informationQualityId * (número entero): identificador del tipo de calidad de la información. Posibles valores en /informationQualities
   
-  - speed (número decimal): velocidad a la que se encuentra el elemento en el momento que envía el evento
+  - speed * (número decimal): velocidad a la que se encuentra el elemento en el momento que envía el evento
+  
+  **** Campo requerido***
