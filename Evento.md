@@ -47,4 +47,4 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - speed * (número decimal): velocidad a la que se encuentra el elemento en el momento que envía el evento
   
-  **** Campo requerido***
+  ***Campo requerido**
