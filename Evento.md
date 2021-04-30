@@ -47,4 +47,4 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - informationQualityId * (número entero): identificador del tipo de calidad de la información. Posibles valores en /informationQualities
   
-  - speed * (número decimal): velocidad en kilometros por hora a la que se encuentra el elemento en el momento que envía el evento
+  - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
