@@ -1,18 +1,26 @@
-El **caso de uso 5** está diseñado para recibir la información relativa a vehículos especiales (eventos dinámicos). 
+El **caso de uso 5** está dedicado a la información relativa a eventos dinámicos como vehículos especiales.
 
 Todas las peticiones que se realicen a la API deben ser enviadas a la
-siguiente URL:
+siguiente URL (URL base):
 
-> Base URL: https://use-case-5-dev.cmobility30.es:8443
+> https://use-case-5-dev.cmobility30.es:8443
 
-En el siguiente enlace se pueden encontrar todos los detalles relativos a la API REST:
+## Publicación
+
+Para **publicar** información se dispone una API REST:
+
+- Los detalles generales para realizar una petición:
 
 > [General · (cmobility30.es)](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
 
-Los detalles de las tablas maestras y datos que pueden componer el evento:
+- Los detalles de las tablas maestras y datos que pueden componer el evento:
 
-> [Tablas Maestras](Tablas-Maestras)
+> [Tablas Maestras](publicacion/Tablas-Maestras)
 
-La estructura del evento se puede ver aquí:
+- Información relativa al evento que se debe enviar:
 
-> [Evento](Evento)
+> [Evento](publicacion/Evento)
+
+## Suscripción
+
+Estamos trabajando en esta sección actualmente. Muy pronto estará disponible.

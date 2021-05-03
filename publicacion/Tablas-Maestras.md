@@ -1,4 +1,4 @@
-Estos endpoints devuelven la información sobre los tipos de datos que pueden conformar el evento.
+Estos *endpoints* devuelven la información sobre los tipos de datos que pueden conformar el evento.
 
 #### Tipos de Baliza
 
@@ -8,7 +8,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, name)
   
-  ```
+  ```json
   [
       {
           "id": 1,
@@ -25,7 +25,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, name)
   
-  ```
+  ```json
   [
       {
           "id": 1,
@@ -46,7 +46,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, name)
   
-  ```
+  ```json
   [
       {
           "id": 1,
@@ -69,7 +69,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, name, changedTimestamp)
   
-  ```
+  ```json
   [
       {
           "id": 1,

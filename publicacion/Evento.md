@@ -6,7 +6,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
 - Body:
   
-  ```
+  ```json
   {
       "companyId": "v2client.acme.com",
       "actionId": "CLI_235",
