@@ -48,3 +48,15 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   - informationQualityId * (número entero): identificador del tipo de calidad de la información. Posibles valores en /informationQualities
   
   - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
+
+#### Requisitos
+
+Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes requisitos al contenido de los mensajes:
+
+- La posición geográfica debe estar contenida en el territorio español
+
+- Se establece una frecuencia de envío de mensajes máxima de un mensaje cada 10 segundos
+
+- La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
+
+- Se requiere una antigüedad máxima de 30 segundos con respecto a la hora UTC para todo tipo de vehículos
