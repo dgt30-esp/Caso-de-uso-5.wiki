@@ -39,7 +39,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - eventTypeId * (número entero): identificador del tipo de evento. Posibles valores en /eventTypes
   
-  - HDOP * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí]([Dilution of precision (navigation) - Wikipedia](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))).
+  - HDOP * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
   - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
 
