@@ -23,4 +23,14 @@ Para **publicar** información se dispone una API REST:
 
 ## Suscripción
 
-Estamos trabajando en esta sección actualmente. Muy pronto estará disponible.
+La parte de suscripción al servicio del caso de uso 5 se hará mediante el protocolo MQTT.
+
+**MQTT (MQ Telemetry Transport)** es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.
+
+El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir**: cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.
+
+La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
+
+> usecase5/events
+
+Ver más información y un ejemplo de conexión [aquí](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
