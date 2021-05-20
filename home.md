@@ -1,5 +1,9 @@
 El **caso de uso 5** está dedicado a la información relativa a eventos dinámicos como vehículos especiales.
 
+El objetivo de este caso de uso es recopilar y publicar información en tiempo real de la localización de transportes especiales que previamente han sido autorizados por DGT.
+
+Se persigue remitir a la plataforma las coordenadas x,y por parte del vehículo especial para permitir que sea detectado por otros vehículos más allá de la línea de visión directa.
+
 Todas las peticiones que se realicen a la API deben ser enviadas a la
 siguiente URL (URL base):
 
