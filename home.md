@@ -41,4 +41,4 @@ Ver más información y un ejemplo de conexión [aquí](https://gitlab.cmobility
 
 #### Información Disponible:
 
-La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día. De forma que se pueda probar la interface de consumo.
+La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.
