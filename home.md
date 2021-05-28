@@ -38,3 +38,7 @@ La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
 > usecase5/events
 
 Ver más información y un ejemplo de conexión [aquí](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
+
+#### Información Disponible:
+
+La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día. De forma que se pueda probar la interface de consumo.
