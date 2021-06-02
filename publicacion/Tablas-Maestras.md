@@ -12,7 +12,19 @@ Estos *endpoints* devuelven la información sobre los tipos de datos que pueden 
   [
       {
           "id": 1,
-          "name": "Vehiculo grandes dimensiones"
+          "name": "Start"
+      },
+      {
+          "id": 2,
+          "name": "End"
+      },
+      {
+          "id": 3,
+          "name": "Intermediate"
+      },
+      {
+          "id": 4,
+          "name": "Perimeter"
       }
   ]
   ```

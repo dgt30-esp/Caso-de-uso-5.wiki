@@ -26,7 +26,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
   
-  - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes
+  - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes. 1 = Start, 2 = End, 3 = Intermediate, 4 = Perimeter
   
   - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
   
@@ -34,7 +34,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - lat * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - eventTypeId * (número entero): identificador del tipo de evento. Posibles valores en /eventTypes
+  - eventTypeId * (número entero): identificador del tipo de evento. Posibles valores en /eventTypes. 1 = Start, 2 = End
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
