@@ -4,10 +4,19 @@ El objetivo de este caso de uso es recopilar y publicar información en tiempo r
 
 Se persigue remitir a la plataforma las coordenadas x,y por parte del vehículo especial para permitir que sea detectado por otros vehículos más allá de la línea de visión directa.
 
-Todas las peticiones que se realicen a la API deben ser enviadas a la
-siguiente URL (URL base):
+La plataforma cuenta con dos funcionalidades diferenciadas para la **publicación (envío)** y para la **suscripción (recepción)** de información. La primera es a través de una API REST y la segunda a través de un servicio MQTT en tiempo real. 
 
-> https://use-case-5-dev.cmobility30.es:8443
+Tanto la funcionalidad de publicación como de suscripción requieren de certificados de acceso distintos que deben ser solicitados y suministrados por DGT 3.0. Estos certificados, de no haber sido solicitados ya, se deberán solicitar a *soporte@cmobility30.es*. 
+
+A continuación se muestran las URLs con las que se accede a cada funcionalidad:
+
+| Modo        | URL                                        | Descripción                                                                                   |
+| ----------- | ------------------------------------------ | --------------------------------------------------------------------------------------------- |
+| Publicación | https://use-case-5-dev.cmobility30.es:8443 | Actual endpoint del entorno de desarrollo que será **deshabilitado** a partir del 26 de julio |
+| Publicación | https://pre.cmobility30.es/use-case-5      | Endpoint del entorno de integración de clientes para la publicación                           |
+| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883        | Endpoint del entorno de integración para la suscripción                                       |
+
+A continuación se describen las dos funcionalidades.
 
 ## Publicación
 
