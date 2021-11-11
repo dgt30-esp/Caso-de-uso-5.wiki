@@ -8,4 +8,4 @@
 
 **Suscripción**
 
-- [MQTT](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT)
+- [MQTT](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT)
