@@ -85,3 +85,64 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 Se puede encontrar más información y un ejemplo de conexión [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
 
 **Nota:** *La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.*
+
+## Errores
+
+Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 – OK**, se pueden considerar **inválidas**. El formato de la respuesta de error es como el siguiente ejemplo:
+
+```json
+{
+    "status": 401,
+    "code": 1,
+    "message": "User not found or valid"
+}
+```
+
+*Esto no aplica para el **Caso de Uso 9 - Grúas**. La información relativa a los errores en ese caso se puede encontrar aquí.
+
+Estos errores tendrán tres categorías principales:
+
+#### Error de Autentificación
+
+- HTTP Status: **401 - Unauthorized**
+  
+  | Code | Message                 |
+  | ---- | ----------------------- |
+  | 1    | User not found or valid |
+
+#### Error de Cliente
+
+- HTTP Status: **400 - Bad Request**
+  
+  | Code | Message                                                             |
+  | ---- | ------------------------------------------------------------------- |
+  | 0    | Authenticate                                                        |
+  | 2    | Entity ID not found                                                 |
+  | 3    | Missing required property                                           |
+  | 4    | The entity received cannot be proccessed                            |
+  | 5    | Incorrect token received                                            |
+  | 6    | Expired token received                                              |
+  | 7    | There is an error with the token provided. Please request a new one |
+  | 8    | No token received                                                   |
+  | 9    | Required request body is missing                                    |
+  | 10   | Event is marked as expired by timestamp                             |
+  | 11   | Missing request header                                              |
+  | 12   | Access denied role                                                  |
+
+En el caso de obtener un *error 3 - Missing required property* la respuesta obtenida tendrá un valor en el *message* que nos indicará los campos que faltan por enviar:
+
+```json
+{
+    "status": 400,
+    "code": 3,
+    "message": "[deviceTypeId: must not be null, deviceUseTypeId: must not be null, informationQualityId: must not be null]"
+}
+```
+
+#### Error de Servidor
+
+- HTTP Status: **500 - Internal Server Error**
+  
+  | Code | Message        |
+  | ---- | -------------- |
+  | 13   | Internal error |
