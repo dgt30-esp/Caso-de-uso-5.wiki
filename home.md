@@ -49,18 +49,24 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 ```json
 ​​​​​​​​{
-"beaconTypeId": 1,
-"timestamp": "2021-06-02T13:34:56.747Z",
-"lon": -4.304818,
-"lat": 41.312456,
-"eventTypeId": 1,
-"speed": 85,
-"provinceId": 40,
-"road": "A-601",
-"pk": 64.73,
-"direction": "UP"
+ "actionId": "CLI_235",
+ "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
+ "beaconTypeId": 1,
+ "timestamp": "2021-06-02T13:34:56.747Z",
+ "lon": -4.304818,
+ "lat": 41.312456,
+ "eventTypeId": 1,
+ "speed": 85,
+ "provinceId": 40,
+ "road": "A-601",
+ "pk": 64.73,
+ "direction": "UP"
 }​​​​​​​​
 ```
+
+- actionId * (texto): Identificador único del evento
+
+- beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
 
 - beaconTypeId (número entero): identificador del tipo de baliza. 1 = Start, 2 = End, 3 = Intermediate, 4 = Perimeter
 
