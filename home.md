@@ -68,7 +68,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)
 
-- beaconTypeId (número entero): identificador del tipo de baliza. 1 = Start, 2 = End, 3 = Intermediate, 4 = Perimeter
+- beaconTypeId (número entero): identificador del tipo de baliza. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
 
 - timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
@@ -76,7 +76,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
 
-- eventTypeId (número entero): identificador del tipo de evento. 1 = Start, 2 = End
+- eventTypeId (número entero): identificador del tipo de evento. 1 = Activation, 2 = Actived, 3 = Deactivation, 4 = Forced deactivation
 
 - speed (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
 
