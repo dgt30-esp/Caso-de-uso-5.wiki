@@ -41,14 +41,14 @@ Estos *endpoints* devuelven la información sobre los tipos de datos que pueden 
   [
       {
           "id": 1,
-          "name": "Activation"
+          "name": "Activation"
       },
       {
-          "id": 2,
+          "id": 2,
           "name": "Actived"
       },
       {
-          "id": 3,
+          "id": 3,
           "name": "Deactivation"
       }
   ]
