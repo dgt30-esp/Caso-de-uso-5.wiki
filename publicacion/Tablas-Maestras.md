@@ -40,7 +40,7 @@ Estos *endpoints* devuelven la información sobre los tipos de datos que pueden 
   ```json
   [
       {
-          "id": 1,
+          "id": 1,
           "name": "Activation"
       },
       {
