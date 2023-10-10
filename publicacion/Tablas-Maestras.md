@@ -24,7 +24,7 @@ Estos *endpoints* devuelven la información sobre los tipos de datos que pueden 
       },
       {
           "id": 4,
-          "name": "Perimeter"
+          "name": "Unique"
       }
   ]
   ```
@@ -41,7 +41,15 @@ Estos *endpoints* devuelven la información sobre los tipos de datos que pueden 
   [
       {
           "id": 1,
-          "name": "Vehiculo grandes dimensiones"
-      }
+          "name": "Activation"
+      },
+      {
+          "id": 2,
+          "name": "Actived"
+      },
+      {
+          "id": 3,
+          "name": "Deactivation"
+      }
   ]
   ```
