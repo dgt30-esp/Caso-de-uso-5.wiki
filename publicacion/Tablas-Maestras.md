@@ -39,17 +39,17 @@ Estos *endpoints* devuelven la información sobre los tipos de datos que pueden 
   
   ```json
   [
-      {
+      {
           "id": 1,
           "name": "Activation"
-      },
+      },
       {
           "id": 2,
-          "name": "Actived"
+          "name": "Actived"
       },
       {
           "id": 3,
-          "name": "Deactivation"
+          "name": "Deactivation"
       }
   ]
   ```
