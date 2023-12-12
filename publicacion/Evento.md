@@ -53,6 +53,6 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 - Se requiere una antigüedad máxima de 30 segundos con respecto a la hora UTC para todo tipo de vehículos
 
 - Se establece a continuación el orden y cantidad de los mensajes:
-1. Eventos de tipo **Activation**, un único mensaje (opcional).
-2. Eventos de tipo **Actived**, tantos mensajes cómo dure la actividad.
-3. Eventos de tipo **Deactivation**, un único mensaje.
+  1. Eventos de tipo **Activation**, un único mensaje (opcional).
+  2. Eventos de tipo **Actived**, tantos mensajes cómo dure la actividad.
+  3. Eventos de tipo **Deactivation**, un único mensaje.
