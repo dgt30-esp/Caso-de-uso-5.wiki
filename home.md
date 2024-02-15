@@ -66,29 +66,29 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 }​​​​​​​​
 ```
 
-- actionId (texto): Identificador único del evento
+- ~~actionId (texto): Identificador único del evento~~
 
-- beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)
+- ~~beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)~~
 
-- beaconTypeId (número entero): identificador del tipo de baliza. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
+- ~~beaconTypeId (número entero): identificador del tipo de baliza. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique~~
 
-- timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
+- ~~timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC~~
 
-- lon (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+- ~~lon (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento~~
 
-- lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+- ~~lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento~~
 
-- eventTypeId (número entero): identificador del tipo de evento. 1 = Activation, 2 = Actived, 3 = Deactivation, 4 = Forced deactivation
+- ~~eventTypeId (número entero): identificador del tipo de evento. 1 = Activation, 2 = Actived, 3 = Deactivation, 4 = Forced deactivation~~
 
-- speed (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
+- ~~speed (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento~~
 
-- provinceId (número entero): identificador de la provincia donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
+- ~~provinceId (número entero): identificador de la provincia donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)~~
 
-- road (número entero): nombre oficial de la carretera donde se genera el evento
+- ~~road (número entero): nombre oficial de la carretera donde se genera el evento~~
 
-- pk (número entero): punto kilométrico donde se genera el evento
+- ~~pk (número entero): punto kilométrico donde se genera el evento~~
 
-- direction (texto): dirección de la carretera donde se genera el evento. UP = Sentido ascendente, DOWN = Sentido descendente, UNKNOWN = Desconocido
+- ~~direction (texto): dirección de la carretera donde se genera el evento. UP = Sentido ascendente, DOWN = Sentido descendente, UNKNOWN = Desconocido~~
 
 ~~Se puede encontrar más información y un ejemplo de conexión [aquí](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).~~
 
