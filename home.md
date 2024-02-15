@@ -4,16 +4,18 @@ El objetivo de este caso de uso es recopilar y publicar información en tiempo r
 
 Se persigue remitir a la plataforma las coordenadas x,y por parte del vehículo especial para permitir que sea detectado por otros vehículos más allá de la línea de visión directa.
 
-La plataforma cuenta con dos funcionalidades diferenciadas para la **publicación (envío)** y para la **suscripción (recepción)** de información. La primera es a través de una API REST y la segunda a través de un servicio MQTT en tiempo real. 
+La plataforma cuenta con dos funcionalidades diferenciadas para la **publicación (envío)** y para la **suscripción (recepción)** de información. La primera es a través de una API REST ~~y la segunda a través de un servicio MQTT en tiempo real~~. 
 
 Tanto la funcionalidad de publicación como de suscripción requieren de certificados de acceso distintos que deben ser solicitados y suministrados por DGT 3.0. Estos certificados, de no haber sido solicitados ya, se deberán solicitar a *soporte@cmobility30.es*. 
+
+**Todo lo relacionado con MQTT está temporalmente deshabilitado.**
 
 A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 
 | Modo        | URL                                   | Descripción                                                         |
 | ----------- | ------------------------------------- | ------------------------------------------------------------------- |
 | Publicación | https://pre.cmobility30.es/use-case-5 | Endpoint del entorno de integración de clientes para la publicación |
-| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883   | Endpoint del entorno de integración para la suscripción             |
+| ~~Suscripción~~ | ~~mqtt://mqtt.pre.cmobility30.es:8883~~   | ~~Endpoint del entorno de integración para la suscripción~~             |
 
 A continuación se describen las dos funcionalidades.
 
@@ -35,17 +37,17 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 ## Suscripción
 
-Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:
+~~Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:~~
 
-**MQTT (MQ Telemetry Transport)** es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.
+**~~MQTT (MQ Telemetry Transport)~~** ~~es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.~~
 
-El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir** y cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.
+~~El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir** y cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.~~
 
-La suscripción al servicio de este caso de uso deberá ser al tópico:
+~~La suscripción al servicio de este caso de uso deberá ser al tópico:~~
 
-> usecase5/events
+> ~~usecase5/events~~
 
-En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
+~~En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:~~
 
 ```json
 ​​​​​​​​{
@@ -88,7 +90,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - direction (texto): dirección de la carretera donde se genera el evento. UP = Sentido ascendente, DOWN = Sentido descendente, UNKNOWN = Desconocido
 
-Se puede encontrar más información y un ejemplo de conexión [aquí](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
+~~Se puede encontrar más información y un ejemplo de conexión [aquí](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).~~
 
 **Nota:** *La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.*
 
