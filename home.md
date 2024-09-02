@@ -54,7 +54,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
  "lon": -4.304818,
  "lat": 41.312456,
  "eventTypeId": 2
-}​​​​​​​​
+}
 ```
 
 - actionId (texto): Identificador único del evento
