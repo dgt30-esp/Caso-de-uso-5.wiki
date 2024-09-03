@@ -34,7 +34,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - lat * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - eventTypeId * (número entero): identificador del tipo de evento. Posibles valores en /eventTypes. 1 = Start, 2 = End
+  - eventTypeId * (número entero): identificador del tipo de evento. Posibles valores en /eventTypes. 1 = Activation, 2 = Actived, 3 = Deactivation
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
