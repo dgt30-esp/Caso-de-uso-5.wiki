@@ -65,7 +65,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
 
-- eventTypeId (número entero): identificador del tipo de evento. 1 = Activation, 2 = Actived, 3 = Deactivation, 4 = Forced deactivation
+- eventTypeId (número entero): identificador del tipo de evento. 1 = Activation, 2 = Actived, 3 = Deactivation
 
 ~~Se puede encontrar más información y un ejemplo de conexión [aquí](https://github.com/dgt30-esp/General/wiki/MQTT).~~
 
