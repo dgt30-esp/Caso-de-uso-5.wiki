@@ -48,12 +48,12 @@ La suscripción al servicio de este caso de uso deberá ser al tópico:
 En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
 ```json
-​​​​​​​​{
- "actionId": "14e1a280f261053b41aefd3197a100a96a551fad28e51e43a1266ff1e62fb488",
- "timestamp": "2024-09-02T12:32:25.534Z",
- "lon": -4.304818,
- "lat": 41.312456,
- "eventTypeId": 2
+{
+    "actionId": "14e1a280f261053b41aefd3197a100a96a551fad28e51e43a1266ff1e62fb488",
+    "timestamp": "2024-09-03T07:26:02Z",
+    "lon": -4.304818,
+    "lat": 41.312456,
+    "eventTypeId": 2
 }
 ```
 
