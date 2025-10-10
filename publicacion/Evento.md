@@ -11,6 +11,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
       "actionId": "CLI_235",
       "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
       "beaconTypeId": 1,
+      "deviceTypeId": 1,
       "timestamp": "2021-03-15T13:34:00.000Z",
       "lon": -3.45368,
       "lat": 40.36586,
@@ -27,6 +28,8 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   - beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
   
   - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
+
+  - deviceTypeId * (número entero): identificador del tipo de dispositivo. Posibles valores en /deviceTypes. 1 = V2, 2 = Aspa-Flecha
   
   - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
   
