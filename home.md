@@ -1,8 +1,8 @@
-El **caso de uso 5** está dedicado a la información relativa a eventos dinámicos como vehículos especiales.
+El **caso de uso 5** está dedicado a la información relativa a eventos dinámicos como vehículos especiales y dispositivos aspa-flecha.
 
-El objetivo de este caso de uso es recopilar y publicar información en tiempo real de la localización de transportes especiales que previamente han sido autorizados por DGT.
+El objetivo de este caso de uso es recopilar y publicar información en tiempo real de la localización de transportes especiales y dispositivos aspa-flecha que previamente han sido autorizados por DGT.
 
-Se persigue remitir a la plataforma las coordenadas x,y por parte del vehículo especial para permitir que sea detectado por otros vehículos más allá de la línea de visión directa.
+Se persigue remitir a la plataforma las coordenadas x,y por parte del vehículo especial y el aspa-flecha para permitir que sea detectado por otros vehículos más allá de la línea de visión directa.
 
 La plataforma cuenta con dos funcionalidades diferenciadas para la **publicación (envío)** y para la **suscripción (recepción)** de información. La primera es a través de una API REST y la segunda a través de un servicio MQTT en tiempo real.
 
@@ -41,9 +41,12 @@ Este caso de uso también dispone de un servicio de suscripción (recepción) de
 
 El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir** y cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.
 
-La suscripción al servicio de este caso de uso deberá ser al tópico:
+La suscripción al servicio de este caso de uso deberá ser a los tópicos:
 
-> out_usecase5_v2
+> out_usecase5_v2 (vehículos especiales)
+
+> out_usecase5_aspaFlecha (dispositivos aspa-flecha)
+
 
 En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
