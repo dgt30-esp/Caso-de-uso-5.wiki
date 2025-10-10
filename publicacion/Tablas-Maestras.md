@@ -53,3 +53,24 @@ Estos *endpoints* devuelven la información sobre los tipos de datos que pueden 
       }
   ]
   ```
+
+#### Tipos de Dispositivos
+
+- Method: GET
+
+- URL: {baseUrl}/masterTables/v1/**deviceTypes**
+
+- Devuelve lista de elementos (id, name)
+  
+  ```json
+  [
+      {
+          "id": 1,
+          "name": "V2"
+      },
+      {
+          "id": 2,
+          "name": "Aspa-Flecha"
+      }
+  ]
+  ```
